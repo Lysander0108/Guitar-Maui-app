@@ -14,12 +14,12 @@ public class User : IEntity
     [MinLength(3)]
     public required string UserName { get; set; }
     
-    
     public int CurrentStreak { get; set; } = 0;
 
-    public List<Lesson> Lessons { get; set; } = new List<Lesson>();
-    
-    
+    public List<Lesson> Lessons { get; set; } = [];
+    public List<Course> Courses { get; set; } = [];
+
+
 
 
 

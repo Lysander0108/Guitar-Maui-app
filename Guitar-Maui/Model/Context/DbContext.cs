@@ -12,5 +12,6 @@ public class dbContext : DbContext
 
     public DbSet<User> Users => Set<User>();
     public DbSet<Lesson> Lessons => Set<Lesson>();
-   
+    public DbSet<Course> Courses => Set<Course>();
+
 }

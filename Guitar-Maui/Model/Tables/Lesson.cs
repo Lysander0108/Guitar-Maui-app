@@ -8,7 +8,15 @@ public class Lesson: IEntity
 {
     [Key]
     public int Id { get; set; }
+    
+    [MaxLength(20)]
+    public required string Name { get; set; }
 
-    [MaxLength(40)]
+    [MaxLength(200)]
     public string SomeInfo { get; set; } = "";
+
+    public bool IsCompleted { get; set; } = false;
+    
+    public int CourseId { get; set; }
+    public Course? Course { get; set; }
 }

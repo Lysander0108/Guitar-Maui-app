@@ -22,14 +22,13 @@ public abstract class BaseServiceClass<TModel>(IDbContextFactory<dbContext> _con
          await context.SaveChangesAsync();
      }
 
-     public async Task Delete(TModel tm)
+     public async Task DeleteAsync(TModel tm)
      {
          await using var context = await _context.CreateDbContextAsync();
          context.Set<TModel>().Remove(tm);
-         await context.SaveChangesAsync();
      }
 
-     public async Task Delete(int id)
+     public async Task DeleteAsync(int id)
      {
          await using var context = await _context.CreateDbContextAsync();
          await  context.Set<TModel>()

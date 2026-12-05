@@ -29,6 +29,7 @@ public static class MauiProgram
         //model reg
         builder.Services.AddSingleton<LessonService>();
         builder.Services.AddSingleton<UserService>();
+        builder.Services.AddSingleton<CourseService>();
         builder.Services.AddTransient<MainPage>();
 
 #if DEBUG
