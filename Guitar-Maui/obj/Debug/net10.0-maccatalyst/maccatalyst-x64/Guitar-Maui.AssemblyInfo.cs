@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Guitar-Maui")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+9aee3ee175e89815798e3768b8e69ac84171d976")]
 [assembly: System.Reflection.AssemblyProductAttribute("Guitar-Maui")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Guitar-Maui")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
